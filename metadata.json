@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Paleta de Cores com IA",
+  "description": "Um aplicativo da web que ajuda designers gráficos a criar paletas de cores e visualizar ideias de mockups com base nas informações da marca, usando a API do Gemini.",
+  "requestFramePermissions": []
+}
